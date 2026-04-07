@@ -37,7 +37,7 @@ El diseño detallado (casos de uso, modelo de datos, arquitectura, C4 del orques
 
 **Criterios de aceptación (orientativos)**
 
-1. Dado un **Hiring Manager** con permisos de lectura/comentario sobre la vacante, puede abrir una **Application** con ver **perfil unificado**, **adjuntos** y **timeline**.
+1. Un **Hiring Manager** con permisos de lectura y comentario sobre la vacante puede abrir una **Application** y ver el **perfil unificado**, los **adjuntos** y la **timeline**.
 2. Si el reclutador y el manager están simultáneamente en el mismo candidato+vacante, el sistema muestra **indicadores de presencia** vía canal en tiempo real (p. ej. WebSocket), sin revelar más información de la necesaria.
 3. El manager puede publicar **comentarios** con mención `@reclutador` (o usuario concreto); el receptor recibe **notificación en vivo** o según reglas de notificación.
 4. Las decisiones explícitas (p. ej. “aprobar paso a entrevista”, “solicitar más datos”) quedan **persistidas en el timeline** y son visibles según **roles y permisos** (notas privadas vs compartidas cuando aplique).
