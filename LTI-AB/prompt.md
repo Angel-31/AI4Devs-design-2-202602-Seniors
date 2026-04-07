@@ -8,9 +8,7 @@ El diseño detallado (casos de uso, modelo de datos, arquitectura, C4 del orques
 
 - [LTI-AB.md](./LTI-AB.md)
 
-Versión canónica del mismo diseño en el módulo anterior:
 
-- `AI4Devs-design-1-202602-Seniors/LTI-AB/LTI-AB.md`
 
 ---
 
